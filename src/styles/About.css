@@ -1,0 +1,16 @@
+.About{
+    height: 50vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #240000;
+    
+}
+h3{
+    color: white;
+}
+p{
+    color: white;
+    text-align: center;
+}
